@@ -4,6 +4,8 @@
 main
 a.out
 *.exe
+finestra
+radix
 
 # File oggetto e librerie
 *.o

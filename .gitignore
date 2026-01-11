@@ -4,8 +4,13 @@
 main
 a.out
 *.exe
+#eseguibili da compilazione c
 finestra
 radix
+radix2
+sig1
+toyhash
+ttt
 
 # File oggetto e librerie
 *.o
