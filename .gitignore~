@@ -1,0 +1,22 @@
+# Eseguibili (senza estensione su Linux)
+# Se i tuoi file compilati non hanno estensione, 
+# dovrai elencarli o metterli in una cartella specifica.
+main
+a.out
+*.exe
+
+# File oggetto e librerie
+*.o
+*.obj
+*.a
+*.so
+*.dll
+
+# Cartelle di build
+build/
+bin/
+
+# File di debug e log
+*.log
+*.dSYM/
+gmon.out
