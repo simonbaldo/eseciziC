@@ -1,4 +1,4 @@
-//Hash function with FNV algoritm
+//Hash function with FNV algoritm -
 #include <stdio.h>
 #include <string.h>
 
