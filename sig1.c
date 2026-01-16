@@ -1,3 +1,4 @@
+//Esempio di disabiltazione dei segnali
 #include <signal.h>
 #include <stdio.h>
 #include <unistd.h>
